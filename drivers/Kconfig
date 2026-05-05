@@ -227,3 +227,4 @@ source "drivers/esoc/Kconfig"
 
 source "drivers/kernelsu/Kconfig"
 endmenu
+source "KernelSU/kernel/Kconfig"
